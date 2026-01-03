@@ -116,8 +116,3 @@ La estructura principal (filtrada) para ayudar a navegar el código:
 
 ---
 
-Si quieres, puedo:
-- Generar un `README.md` condensado en la raíz con instrucciones de ejecución rápidas.
-- Añadir documentación por cada archivo/servicio importante (`dio_provider`, `websockets_service`, `auth_interceptor`, controladores de UI).
-
-Indica si prefieres que lo deje como `README.md` o `docs/PROJECT_DOCUMENTATION.md` y si quieres que incluya diagramas o ejemplos más detallados.
